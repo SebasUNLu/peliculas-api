@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API_Curso.VSCode.webapi", "API_Curso.VSCode.webapi.csproj", "{A942BB23-50E2-F668-655F-9A62B44D66E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A942BB23-50E2-F668-655F-9A62B44D66E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A942BB23-50E2-F668-655F-9A62B44D66E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A942BB23-50E2-F668-655F-9A62B44D66E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A942BB23-50E2-F668-655F-9A62B44D66E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5A76D307-8794-49E0-BAB6-A011704AA1D1}
+	EndGlobalSection
+EndGlobal

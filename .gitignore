@@ -1,0 +1,67 @@
+# -----------------------------
+# 🔧 Archivos de configuración sensibles
+# -----------------------------
+.env
+appsettings.Development.json
+appsettings.Local.json
+appsettings.json
+appsettings.*.json
+!appsettings.json           # Incluye solo el base si no tiene datos sensibles
+
+# -----------------------------
+# 🧩 Archivos generados por .NET
+# -----------------------------
+bin/
+obj/
+out/
+Debug/
+Release/
+
+# -----------------------------
+# 🧰 Herramientas de usuario
+# -----------------------------
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+
+# -----------------------------
+# 📦 Dependencias
+# -----------------------------
+packages/
+node_modules/
+
+# -----------------------------
+# 💾 Logs y cache
+# -----------------------------
+*.log
+*.tlog
+*.cache
+*.tmp
+*.temp
+*.DS_Store
+Thumbs.db
+
+# -----------------------------
+# 🧮 Migraciones temporales (opcional)
+# -----------------------------
+# Si usas EF Core y querés ignorar migraciones locales:
+# Migrations/
+
+# -----------------------------
+# 🧠 Archivos de despliegue y secretos
+# -----------------------------
+*.key
+*.pfx
+*.cer
+*.crt
+*.pem
+secrets.json
+
+# -----------------------------
+# 🚀 Vercel y Render configs
+# -----------------------------
+.vercel/
+render.yaml

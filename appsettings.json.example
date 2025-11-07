@@ -1,0 +1,15 @@
+{
+  "ApiSettings":{
+    "ClaveSecreta": "aqui va la clave secreta para JWT"
+  },
+  "ConnectionStrings": {
+    "ConexionSQL": "Server={SERVER_NAME}\\SQLEXPRESS;Database={DATABASE_NAME};User ID={USERNAME};Password={PASSWORD};TrustServerCertificate=true;MultipleActiveResultSets=true"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}

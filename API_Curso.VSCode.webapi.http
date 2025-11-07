@@ -1,0 +1,6 @@
+@API_Curso.VSCode.webapi_HostAddress = http://localhost:5145
+
+GET {{API_Curso.VSCode.webapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
