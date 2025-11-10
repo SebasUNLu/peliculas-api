@@ -2,6 +2,8 @@
 
 API RESTful desarrollada en **.NET 8 Web API** que gestiona información sobre categorías, películas y usuarios.  
 Incluye autenticación JWT, versionado de endpoints, y un panel de documentación interactivo mediante **Swagger UI**.
+![alt text](/README%20images/image1.png)
+![alt text](/README%20images/image2.png)
 
 ---
 
