@@ -18,7 +18,7 @@ using Microsoft.OpenApi.Models;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-builder.Services.AddDbContext<ApplicationDbContext>(opciones => opciones.UseSqlServer(builder.Configuration.GetConnectionString("ConexionSQL")));
+builder.Services.AddDbContext<ApplicationDbContext>(opciones => opciones.UseNpgsql(builder.Configuration.GetConnectionString("ConexionSQL")));
 
 // soporte para autenticacion con .net identity
 builder.Services.AddIdentity<AppUsuario, IdentityRole>().AddEntityFrameworkStores<ApplicationDbContext>();
@@ -160,19 +160,30 @@ builder.Services.AddApiVersioning(opt =>
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
-  // Rutas OpenAPI y Swagger UI disponibles solo en desarrollo
-  app.MapOpenApi(); // -> /openapi/v1.json
+// if (app.Environment.IsDevelopment())
+// {
+//   // Rutas OpenAPI y Swagger UI disponibles solo en desarrollo
+//   app.MapOpenApi(); // -> /openapi/v1.json
 
-  app.UseSwagger(); // -> /swagger/v1/swagger.json
-  app.UseSwaggerUI(options =>
-  {
-    options.SwaggerEndpoint("/swagger/v1/swagger.json", "Mi API ASP.NET v1");
-    options.SwaggerEndpoint("/swagger/v2/swagger.json", "Mi API ASP.NET v2");
-    options.RoutePrefix = "swagger"; // hace que Swagger UI esté en /swagger
-  });
-}
+//   app.UseSwagger(); // -> /swagger/v1/swagger.json
+//   app.UseSwaggerUI(options =>
+//   {
+//     options.SwaggerEndpoint("/swagger/v1/swagger.json", "Mi API ASP.NET v1");
+//     options.SwaggerEndpoint("/swagger/v2/swagger.json", "Mi API ASP.NET v2");
+//     options.RoutePrefix = "swagger"; // hace que Swagger UI esté en /swagger
+//   });
+// }
+
+// Rutas OpenAPI y Swagger UI disponibles solo en desarrollo
+app.MapOpenApi(); // -> /openapi/v1.json
+
+app.UseSwagger(); // -> /swagger/v1/swagger.json
+app.UseSwaggerUI(options =>
+{
+  options.SwaggerEndpoint("/swagger/v1/swagger.json", "Mi API ASP.NET v1");
+  options.SwaggerEndpoint("/swagger/v2/swagger.json", "Mi API ASP.NET v2");
+  options.RoutePrefix = "swagger"; // hace que Swagger UI esté en /swagger
+});
 
 // soporte para archivos estaticos como imagenes
 app.UseStaticFiles();
